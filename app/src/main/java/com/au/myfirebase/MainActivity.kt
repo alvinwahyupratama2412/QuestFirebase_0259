@@ -9,7 +9,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
 import androidx.compose.ui.Modifier
 import com.au.myfirebase.ui.theme.MyfirebaseTheme
-import com.au.myfirebase.repositori.AplikasiDataSiswa
+import com.au.myfirebase.view.controllNavigasi.DataSiswaApp
 
 class MainActivity : ComponentActivity() {
 
@@ -24,7 +24,7 @@ class MainActivity : ComponentActivity() {
                     modifier = Modifier.fillMaxSize()
                 ) { innerPadding ->
 
-                    AplikasiDataSiswa(
+                    DataSiswaApp(
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
